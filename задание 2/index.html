@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proton Trade — Робот-помощник</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="https://cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">
+          <i class="fa-solid fa-atom"></i>
+        </span>
+        <span class="logo-text">proton<span>trade</span></span>
+      </a>
+
+      <nav class="nav">
+        <a href="#features" class="nav-link">Наши возможности</a>
+        <a href="#benefits" class="nav-link">Что вы получаете</a>
+        <a href="#partners" class="nav-link">Наши партнеры</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-btn">
+          RU <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <button type="button" class="btn btn-outline" data-modal="login">Войти</button>
+        <button type="button" class="btn btn-primary" data-modal="register">Регистрация</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero-секция -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="badge-text">Робот-помощник</span>
+          <h1 class="hero-title">Proton Trade</h1>
+          <p class="hero-subtitle">Облегчает торговлю на криптобирже</p>
+
+          <div class="hero-cta">
+            <button type="button" class="btn btn-primary btn-lg" data-modal="register">
+              Попробовать <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <div class="hero-note">
+              <i class="fa-regular fa-circle-check"></i>
+              <span>Для вас это 100% бесплатно</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="illustration-card">
+            <div class="coin-stack">
+              <div class="coin coin-gold"><i class="fa-brands fa-bitcoin"></i></div>
+              <div class="coin coin-blue"><i class="fa-brands fa-ethereum"></i></div>
+            </div>
+            <div class="chart-window">
+              <div class="chart-bars">
+                <span style="height: 35%"></span>
+                <span style="height: 55%"></span>
+                <span style="height: 45%"></span>
+                <span style="height: 75%"></span>
+                <span style="height: 60%"></span>
+                <span style="height: 92%" class="active"></span>
+              </div>
+              <div class="shield-badge"><i class="fa-solid fa-shield-halved"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок статистики -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <div class="stat-value">8 474</div>
+          <div class="stat-label">Криптовалюты</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">&gt;$1.5T</div>
+          <div class="stat-label">Капитализация рынка</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">&gt;$214Bn</div>
+          <div class="stat-label">Объём за 24ч</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">61,1%</div>
+          <div class="stat-label">BTC Dominance</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Наши возможности -->
+    <section class="features" id="features">
+      <div class="container features-grid">
+        <div class="features-heading">
+          <h2>Наши<br>возможности</h2>
+        </div>
+
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-sliders"></i></div>
+          <h3>Покажем тренды</h3>
+          <p>Робот-помощник анализирует актив и дает рекомендации по направлению торговли на основе нескольких таймфреймов: H1, M30, M15</p>
+          <div class="feature-how">
+            <strong>Как использовать</strong>
+            <span>Не рекомендуем торговать в шорт, если на всех таймфреймах тренд вверх</span>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-crosshairs"></i></div>
+          <h3>Stop loss &amp; Take Profit</h3>
+          <p>Робот-помощник анализирует волатильность актива за несколько дней, рассчитывает размер Stop loss и несколько Take profit</p>
+          <div class="feature-how">
+            <strong>Как использовать</strong>
+            <span>Получив рассчитанные Stop loss и Take profit, вы можете установить их на бирже при заключении сделки</span>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-chart-line"></i></div>
+          <h3>Волатильность</h3>
+          <p>Робот-помощник анализирует волатильность и показывает в процентах и пунктах</p>
+          <div class="feature-how">
+            <strong>Как использовать</strong>
+            <span>Чем выше/меньше волатильность, тем больше/меньше вы можете заработать и выше/ниже риски</span>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-layer-group"></i></div>
+          <h3>Ближайшие уровни</h3>
+          <p>Робот-помощник анализирует уровни поддержки и сопротивления на основе исторических данных и показывает ближайшие</p>
+          <div class="feature-how">
+            <strong>Как использовать</strong>
+            <span>На уровнях поддержки/сопротивления часто происходят отскоки, что можно использовать для входа или выхода из сделки</span>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+          <h3>Актуальная информация</h3>
+          <p>Отображается цена актива в реальном времени и изменение цены за 24 часа</p>
+          <div class="feature-how">
+            <strong>Как использовать</strong>
+            <span>Помогает быстро оценить текущую ситуацию на рынке перед открытием позиции</span>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- Что вы получаете (с твоими 3 картинками) -->
+    <section class="benefits" id="benefits">
+      <div class="container">
+        <h2 class="section-title">Что вы получаете</h2>
+
+        <div class="benefit-row">
+          <div class="benefit-text">
+            <h3>Увеличится % положительных сделок</h3>
+            <p>При следовании рекомендациям робота-помощника все ваши сделки будут по тренду, что увеличит % положительных сделок.</p>
+          </div>
+          <div class="benefit-visual">
+            <img src="Financial.jpg" alt="Увеличится процент положительных сделок" class="benefit-img">
+          </div>
+        </div>
+
+        <div class="benefit-row benefit-row-reverse">
+          <div class="benefit-text">
+            <h3>Понятный риск-менеджмент</h3>
+            <p>Всегда правильные стоп-лос и тейк-профит, расчитаный на основании волатильности инструмента, а не мифические и не понятные 5%, 20%, 30% неизвестно от чего.</p>
+          </div>
+          <div class="benefit-visual">
+            <img src="defjpg.jpg" alt="Понятный риск-менеджмент" class="benefit-img">
+          </div>
+        </div>
+
+        <div class="benefit-row">
+          <div class="benefit-text">
+            <h3>Уменьшение количества убыточных сделок</h3>
+            <p>За счет автоматического поиска уровней, вы сможете сократить число не системных сделок совершая сделки от ценовых уровней.</p>
+          </div>
+          <div class="benefit-visual">
+            <img src="sucses.png" alt="Уменьшение количества убыточных сделок" class="benefit-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Синий баннер CTA -->
+    <section class="cta-banner">
+      <div class="container cta-inner">
+        <div class="cta-content">
+          <span class="cta-label">Робот-помощник</span>
+          <h2>Proton Trade</h2>
+          <button type="button" class="btn btn-white btn-lg" data-modal="register">
+            Попробовать <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <div class="cta-phones">
+          <div class="phone phone-back">
+            <div class="phone-screen">
+              <div class="phone-header">BTC / USDT</div>
+              <div class="phone-price">$64 280.50</div>
+              <div class="phone-tag">Trend: UP (H1, M30)</div>
+            </div>
+          </div>
+          <div class="phone phone-front">
+            <div class="phone-screen">
+              <div class="phone-header">Take Profit</div>
+              <div class="phone-row"><span>TP 1:</span><strong>$65 100</strong></div>
+              <div class="phone-row"><span>TP 2:</span><strong>$66 450</strong></div>
+              <div class="phone-row danger"><span>Stop Loss:</span><strong>$63 120</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Партнеры -->
+    <section class="partners" id="partners">
+      <div class="container partners-inner">
+        <h2 class="partners-title">Партнеры</h2>
+        <div class="partners-grid">
+          <div class="partner-logo"><i class="fa-solid fa-diamond"></i> BINANCE</div>
+          <div class="partner-logo"><i class="fa-solid fa-fire"></i> HuobiGlobal</div>
+          <div class="partner-logo"><i class="fa-solid fa-border-all"></i> OKEX</div>
+          <div class="partner-logo"><i class="fa-solid fa-leaf"></i> BITFINEX</div>
+          <div class="partner-logo"><i class="fa-solid fa-cubes"></i> HitBTC</div>
+          <div class="partner-logo"><i class="fa-solid fa-stamp"></i> Bitstamp</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="logo logo-footer">
+        <span class="logo-mark"><i class="fa-solid fa-atom"></i></span>
+        <span class="logo-text">proton<span>trade</span></span>
+      </a>
+      <p class="copyright">&copy; 2021 - 2026 Proton trade. All rights reserved</p>
+      <button type="button" class="footer-link" data-modal="register">Модальные окна</button>
+    </div>
+  </footer>
+
+  <!-- Модальное окно -->
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Закрыть">&times;</button>
+      <h3 id="modalTitle">Регистрация в Proton Trade</h3>
+      <form class="modal-form" id="modalForm">
+        <label>
+          Электронная почта
+          <input type="email" placeholder="name@example.com" required>
+        </label>
+        <label>
+          Пароль
+          <input type="password" placeholder="Введите пароль" required>
+        </label>
+        <button type="submit" class="btn btn-primary btn-block" id="modalSubmit">Продолжить</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
